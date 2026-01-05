@@ -1,0 +1,334 @@
+/* ========================================
+   FEEDBACK SUBMISSION SECTION
+   ======================================== */
+.feedback-section {
+  position: relative;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e8f0ff 100%);
+  overflow: hidden;
+}
+
+.feedback-header {
+  text-align: center;
+  animation: slideUp 0.8s ease-out both;
+}
+
+.feedback-header .header-line {
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #00a86b, #ff6b35);
+  border-radius: 2px;
+  margin: 0 auto;
+}
+
+.feedback-form-wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+  animation: scaleIn 0.6s ease-out both;
+}
+
+.feedback-form {
+  background: white;
+  padding: 50px;
+  border-radius: 25px;
+  box-shadow: 0 20px 60px rgba(0, 168, 107, 0.15);
+  border: 2px solid rgba(0, 168, 107, 0.1);
+}
+
+.form-section {
+  animation: fadeInUp 0.8s ease-out both;
+}
+
+.form-section:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.form-section:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+.form-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 2rem;
+  position: relative;
+  padding-bottom: 1rem;
+}
+
+.form-title::after {
+  content: '';
+  position: absolute;
+  width: 50px;
+  height: 3px;
+  background: linear-gradient(90deg, #00a86b, #ff6b35);
+  bottom: 0;
+  left: 0;
+  border-radius: 2px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.form-label i {
+  color: #00a86b;
+}
+
+.form-control {
+  padding: 12px 18px;
+  font-size: 1rem;
+  border: 2px solid rgba(0, 168, 107, 0.2);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.form-control:focus {
+  border-color: #00a86b;
+  box-shadow: 0 0 0 3px rgba(0, 168, 107, 0.1);
+  outline: none;
+}
+
+.form-control::placeholder {
+  color: #ccc;
+}
+
+textarea.form-control {
+  resize: vertical;
+  min-height: 150px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.form-control:hover {
+  border-color: #004d99;
+}
+
+small.text-muted {
+  font-size: 0.85rem;
+  color: #666666 !important;
+  margin-top: 5px;
+}
+
+/* Employment Toggle */
+.employment-toggle {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.toggle-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border: 2px solid rgba(0, 168, 107, 0.2);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  flex: 1;
+  justify-content: center;
+  font-weight: 500;
+}
+
+.toggle-label:hover {
+  border-color: #00a86b;
+  background: rgba(0, 168, 107, 0.05);
+}
+
+.toggle-label input[type='radio'] {
+  cursor: pointer;
+  accent-color: #00a86b;
+  width: 18px;
+  height: 18px;
+}
+
+.toggle-label input[type='radio']:checked + .toggle-text {
+  color: #00a86b;
+  font-weight: 700;
+}
+
+.toggle-text {
+  transition: all 0.3s ease;
+}
+
+/* Success Message */
+.success-message {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.5s ease;
+}
+
+.success-message.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.success-content {
+  background: white;
+  padding: 60px 50px;
+  border-radius: 25px;
+  text-align: center;
+  box-shadow: 0 25px 80px rgba(0, 168, 107, 0.3);
+  border: 3px solid #00a86b;
+  animation: popIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.success-content i {
+  font-size: 4rem;
+  color: #00a86b;
+  margin-bottom: 20px;
+  display: block;
+  animation: bounce 0.6s ease-out;
+}
+
+.success-content h4 {
+  font-size: 2rem;
+  color: #1a1a1a;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.success-content p {
+  font-size: 1.1rem;
+  color: #666666;
+  margin: 0;
+}
+
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.3);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+@keyframes bounce {
+  0% {
+    transform: scale(0);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Feedback Floating Shapes */
+.shape-8 {
+  width: 300px;
+  height: 300px;
+  background: linear-gradient(135deg, #00a86b, transparent);
+  border-radius: 50%;
+  opacity: 0.05;
+  position: absolute;
+  top: 10%;
+  right: -50px;
+  animation: float 8s ease-in-out infinite;
+}
+
+.shape-9 {
+  width: 250px;
+  height: 250px;
+  background: linear-gradient(135deg, #004d99, transparent);
+  border-radius: 50%;
+  opacity: 0.05;
+  position: absolute;
+  bottom: 10%;
+  left: -50px;
+  animation: float 6s ease-in-out infinite reverse;
+}
+
+/* Responsive Design for Feedback Section */
+@media (max-width: 768px) {
+  .feedback-form {
+    padding: 30px 20px;
+  }
+
+  .form-title {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .employment-toggle {
+    flex-direction: column;
+  }
+
+  .toggle-label {
+    padding: 10px 15px;
+    font-size: 0.95rem;
+  }
+
+  .success-content {
+    padding: 40px 30px;
+  }
+
+  .success-content i {
+    font-size: 3rem;
+  }
+
+  .success-content h4 {
+    font-size: 1.5rem;
+  }
+
+  .success-content p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .feedback-form {
+    padding: 20px 15px;
+  }
+
+  .form-label {
+    font-size: 0.95rem;
+  }
+
+  .form-control {
+    padding: 10px 12px;
+    font-size: 0.95rem;
+  }
+
+  .form-title {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+  }
+
+  .form-section {
+    margin-top: 2rem !important;
+  }
+
+  .success-content {
+    padding: 30px 20px;
+    border-radius: 15px;
+  }
+
+  .success-content i {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+  }
+
+  .success-content h4 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+  }
+}
